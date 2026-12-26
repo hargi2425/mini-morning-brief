@@ -141,6 +141,3 @@ npm test && npm run lint && npm run typecheck && npm run build
 - API tests cover rejected requests only; database and UI behaviour are checked by hand.
 - `npm audit` reports advisories in Prisma's command-line dependencies; review before wider use.
 
-## Time spent
-
-_Add your actual hours._
