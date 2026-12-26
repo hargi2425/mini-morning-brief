@@ -1,0 +1,20 @@
+{
+  "name": "mini-morning-brief",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev:api": "npm run dev -w api",
+    "dev:web": "npm run dev -w web",
+    "test": "npm run test -w api",
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "build": "npm run build --workspaces",
+    "db:migrate": "npm run db:migrate -w api",
+    "db:import": "npm run db:import -w api"
+  }
+}
