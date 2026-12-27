@@ -3,7 +3,7 @@
 A watchlist and a factual daily brief built from end-of-day market data: close, day change,
 volume ratio, previous 20-day high and low, and rule-based flags. No advice, targets or predictions.
 
-**Live app:** _add your Vercel URL_
+**Live app:** https://mini-morning-brief-web-ruddy.vercel.app
 
 ## Stack
 
